@@ -1,0 +1,6 @@
+{
+  "name": "BizTrack",
+  "description": "Smart Business Expense & Profit Tracker for small business owners. Understand your money and grow your business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
